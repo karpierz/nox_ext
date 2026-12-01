@@ -1,6 +1,11 @@
 Changelog
 =========
 
+0.6.3 (2026-12-01)
+------------------
+- Added support for Python 3.16
+- Setup updates, fixes and improvements.
+
 0.6.2 (2026-11-20)
 ------------------
 - Setup update (nox>=2026.10.20).

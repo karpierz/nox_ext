@@ -3,11 +3,11 @@
 
 [build-system]
 build-backend = "setuptools.build_meta"
-requires = [ "setuptools>=81.0.0", "packaging>=26.3.0" ]
+requires = [ "setuptools>=81.0.0", "packaging>=26.4.0" ]
 
 [project]
 name = "nox_ext"
-version = "0.6.2"
+version = "0.6.3"
 description = "Utility functions and helpers for Nox."
 keywords = [ "nox_ext", "nox-ext", "nox", "packaging" ]
 license = "Zlib"
@@ -38,6 +38,7 @@ classifiers = [
   "Programming Language :: Python :: 3.13",
   "Programming Language :: Python :: 3.14",
   "Programming Language :: Python :: 3.15",
+  "Programming Language :: Python :: 3.16",
   "Programming Language :: Python :: Implementation :: CPython",
   "Programming Language :: Python :: Implementation :: PyPy",
   "Programming Language :: Python :: Implementation :: GraalPy",
@@ -51,7 +52,7 @@ dynamic = [ "readme" ]
 dependencies = [
   # mandatory
   "typing-extensions>=4.16.0",
-  "packaging>=26.3.0",
+  "packaging>=26.4.0",
   # others
   "nox>=2026.10.20",
   "build>=1.6.1",
@@ -72,9 +73,9 @@ test = [
 ]
 coverage = [
   { include-group = "test" },
-  "coverage>=7.17.3",
+  "coverage>=7.17.5",
   "covdefaults>=2.3.0",
-  "diff-cover>=11.0.4",
+  "diff-cover>=11.0.5",
 ]
 docs = [
   { include-group = "base" },
