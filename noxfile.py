@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Adam Karpierz
+# SPDX-FileCopyrightText: 2026 Adam Karpierz
 # SPDX-License-Identifier: Zlib
 
 # /// script

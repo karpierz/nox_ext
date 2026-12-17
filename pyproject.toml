@@ -1,4 +1,4 @@
-# Copyright (c) 2025 Adam Karpierz
+# SPDX-FileCopyrightText: 2025 Adam Karpierz
 # SPDX-License-Identifier: Zlib
 
 [build-system]
@@ -7,7 +7,7 @@ requires = [ "setuptools>=81.0.0", "packaging>=26.4.0" ]
 
 [project]
 name = "nox_ext"
-version = "0.6.3"
+version = "0.6.5"
 description = "Utility functions and helpers for Nox."
 keywords = [ "nox_ext", "nox-ext", "nox", "packaging" ]
 license = "Zlib"
@@ -61,7 +61,7 @@ dependencies = [
 
 [dependency-groups]
 base = [
-  "pip>=26.3.0; platform_python_implementation!='GraalVM'",
+  "pip>=26.3.1; platform_python_implementation!='GraalVM'",
   "pip>=26.1.2; platform_python_implementation=='GraalVM' and python_version~='3.13.0'",
   "pip>=24.3.1; platform_python_implementation=='GraalVM' and python_version~='3.12.0'",
   "setuptools>=81.0.0",
@@ -73,9 +73,9 @@ test = [
 ]
 coverage = [
   { include-group = "test" },
-  "coverage>=7.17.5",
+  "coverage>=7.18.0",
   "covdefaults>=2.3.0",
-  "diff-cover>=11.0.5",
+  "diff-cover>=12.0.0",
 ]
 docs = [
   { include-group = "base" },
@@ -88,7 +88,7 @@ docs = [
   "sphinx-prompt>=1.10.2",
   "sphinx-copybutton>=0.5.2",
   "sphinxcontrib-spelling>=8.0.2",
-  "sphinx-lint>=1.0.2",
+  "sphinx-lint>=1.1.0",
   "restructuredtext-lint>=2.0.2",
   "nbsphinx>=0.9.8",
 ]
@@ -113,7 +113,7 @@ lint = [
 ]
 typing = [
   { include-group = "base" },
-  "mypy>=2.4.1",
+  "mypy>=2.5.0",
   "mypy-extensions>=1.2.0",
   "types-setuptools>=81.0.0.20260209",
 ]
